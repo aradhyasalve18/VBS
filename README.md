@@ -26,4 +26,3 @@ A modern, secure web-based banking application built with **Java Spring Boot** a
 5. Access the application in your browser at `http://localhost:8081`
 
 ---
-*Built with ❤️ to demonstrate secure backend architecture combined with state-of-the-art frontend aesthetics.*
